@@ -1,0 +1,639 @@
+{
+ "title": "How to Use the La Maison Scheduling Page",
+ "subtitle": "For La Maison cleaners and property inspectors",
+ "end_title": "Thank you for taking such good care of La Maison.",
+ "end_subtitle": "Questions? Open the Help tab.",
+ "caption_fixes": {},
+ "extra_boxes": {},
+ "segments": [
+  {
+   "spoken": "There are six tabs across the top: My dates, Tasks, Supplies, Contractors, Invoices, and Help.",
+   "tts": "[warmly] There are six tabs across the top: My dates, Tasks, Supplies, Contractors, Invoices, and Help.",
+   "caption": null,
+   "screen": "home",
+   "highlights": [
+    "tabs"
+   ]
+  },
+  {
+   "spoken": "The page says hello by name, and each tab starts with a short welcome and three quick steps.",
+   "tts": "The page says hello by name, and each tab starts with a short welcome and three quick steps.",
+   "caption": null,
+   "screen": "home",
+   "highlights": [
+    "greeting"
+   ]
+  },
+  {
+   "spoken": "Let's start with My dates. This is where you pick the days you'd like to clean at La Maison.",
+   "tts": "[happy] Let's start with My dates. This is where you pick the days you'd like to clean at La Maison.",
+   "caption": null,
+   "screen": "home",
+   "highlights": [
+    "tab_mydates"
+   ]
+  },
+  {
+   "spoken": "The yellow box lists the three steps to sign up.",
+   "tts": "The yellow box lists the three steps to sign up.",
+   "caption": null,
+   "screen": "howto",
+   "highlights": [
+    "howto"
+   ]
+  },
+  {
+   "spoken": "Every date gets its own card. A grey card with a lock means someone already has that day.",
+   "tts": "Every date gets its own card. A grey card with a lock means someone already has that day.",
+   "caption": null,
+   "screen": "taken",
+   "highlights": [
+    "card_taken"
+   ]
+  },
+  {
+   "spoken": "The card also shows the cleaner and the inspector for that day, so you know who you're working with.",
+   "tts": "The card also shows the cleaner and the inspector for that day, so you know who you're working with.",
+   "caption": null,
+   "screen": "taken",
+   "highlights": [
+    "card_taken"
+   ]
+  },
+  {
+   "spoken": "A white card with an empty box is open for you. The word Needed means that job is still available.",
+   "tts": "A white card with an empty box is open for you. The word Needed means that job is still available.",
+   "caption": null,
+   "screen": "open",
+   "highlights": [
+    "card_open"
+   ]
+  },
+  {
+   "spoken": "Some cards say same-day turnover, right next to the hours. That means a guest checks out and another checks in on the same day.",
+   "tts": "Some cards say same-day turnover, right next to the hours. That means a guest checks out and another checks in on the same day.",
+   "caption": null,
+   "screen": "sameday",
+   "highlights": [
+    "card_sameday"
+   ]
+  },
+  {
+   "spoken": "And some cards show only the checkout time, like this one.",
+   "tts": "And some cards show only the checkout time, like this one.",
+   "caption": null,
+   "screen": "sameday",
+   "highlights": [
+    "card_checkout"
+   ]
+  },
+  {
+   "spoken": "The dates run in order, soonest first. Keep scrolling to see the months ahead.",
+   "tts": "The dates run in order, soonest first. Keep scrolling to see the months ahead.",
+   "caption": null,
+   "screen": "sameday",
+   "highlights": []
+  },
+  {
+   "spoken": "Found a day you like? Tap the card. The box fills in with a check mark.",
+   "tts": "[happy] Found a day you like? Tap the card. The box fills in with a check mark.",
+   "caption": null,
+   "screen": "checked",
+   "highlights": [
+    "card_checked"
+   ]
+  },
+  {
+   "spoken": "Pick as many dates as you want, all in one visit.",
+   "tts": "Pick as many dates as you want, all in one visit.",
+   "caption": null,
+   "screen": "checked",
+   "highlights": [
+    "card_checked"
+   ]
+  },
+  {
+   "spoken": "Now the important part: tap Sign me up. That tap puts your name on the La Maison calendar.",
+   "tts": "[warmly] Now the important part: tap Sign me up. That tap puts your name on the La Maison calendar.",
+   "caption": null,
+   "screen": "checked",
+   "highlights": [
+    "signup"
+   ]
+  },
+  {
+   "spoken": "A check mark alone doesn't save your spot. If you leave without tapping Sign me up, the date stays open.",
+   "tts": "A check mark alone doesn't save your spot. If you leave without tapping Sign me up, the date stays open.",
+   "caption": null,
+   "screen": "checked",
+   "highlights": [
+    "signup"
+   ]
+  },
+  {
+   "spoken": "The Sign me up button is at the bottom of the screen. It turns dark blue once you've changed a date.",
+   "tts": "The Sign me up button is at the bottom of the screen. It turns dark blue once you've changed a date.",
+   "caption": null,
+   "screen": "open",
+   "highlights": [
+    "signup_off"
+   ]
+  },
+  {
+   "spoken": "Tap step 2 at the top to see the shared calendar.",
+   "tts": "Tap step 2 at the top to see the shared calendar.",
+   "caption": null,
+   "screen": "home",
+   "highlights": [
+    "step2"
+   ]
+  },
+  {
+   "spoken": "It shows your name on every date you signed up for.",
+   "tts": "It shows your name on every date you signed up for.",
+   "caption": null,
+   "screen": "step2_view",
+   "highlights": []
+  },
+  {
+   "spoken": "Plans change, and that's fine. Uncheck the date, tap Sign me up again, and it opens up for someone else.",
+   "tts": "[warmly] Plans change, and that's fine. Uncheck the date, tap Sign me up again, and it opens up for someone else.",
+   "caption": null,
+   "screen": "help_cant",
+   "highlights": [
+    "help_cant"
+   ]
+  },
+  {
+   "spoken": "Inspectors, your link works the same way, with inspections in place of cleanings.",
+   "tts": "Inspectors, your link works the same way, with inspections in place of cleanings.",
+   "caption": null,
+   "screen": "insp_home",
+   "highlights": [
+    "insp_greeting"
+   ]
+  },
+  {
+   "spoken": "Your white cards are the dates that still need an inspection. You can also see who's cleaning that day.",
+   "tts": "Your white cards are the dates that still need an inspection. You can also see who's cleaning that day.",
+   "caption": null,
+   "screen": "insp_open",
+   "highlights": [
+    "insp_card_open"
+   ]
+  },
+  {
+   "spoken": "Cleaners and inspectors sign up separately, so one date can have both of you on it.",
+   "tts": "Cleaners and inspectors sign up separately, so one date can have both of you on it.",
+   "caption": null,
+   "screen": "insp_open",
+   "highlights": []
+  },
+  {
+   "spoken": "Inspectors, after you sign up, you can change the time you'll arrive on each of your dates.",
+   "tts": "Inspectors, after you sign up, you can change the time you'll arrive on each of your dates.",
+   "caption": null,
+   "screen": "help_arrival",
+   "highlights": [
+    "help_arrival"
+   ]
+  },
+  {
+   "spoken": "Please don't leave before the cleaner leaves, and double check that the front door is locked.",
+   "tts": "[warmly] Please don't leave before the cleaner leaves, and double check that the front door is locked.",
+   "caption": null,
+   "screen": "help_arrival",
+   "highlights": [
+    "help_arrival"
+   ]
+  },
+  {
+   "spoken": "Next up, the Tasks tab. Inspectors, this is your checklist for every visit.",
+   "tts": "[happy] Next up, the Tasks tab. Inspectors, this is your checklist for every visit.",
+   "caption": null,
+   "screen": "tasks_top",
+   "highlights": [
+    "tab_tasks_t"
+   ]
+  },
+  {
+   "spoken": "The welcome box has three steps: open each area of the house, check off every item, then tap Submit.",
+   "tts": "The welcome box has three steps: open each area of the house, check off every item, then tap Submit.",
+   "caption": null,
+   "screen": "tasks_top",
+   "highlights": [
+    "tasks_welcome"
+   ]
+  },
+  {
+   "spoken": "Please go through the whole list every time, even if the house looked great last visit.",
+   "tts": "[warmly] Please go through the whole list every time, even if the house looked great last visit.",
+   "caption": null,
+   "screen": "tasks_note",
+   "highlights": [
+    "tasks_note"
+   ]
+  },
+  {
+   "spoken": "There are 76 items, sorted into 13 areas like Bathroom, Kitchen, and Living Areas.",
+   "tts": "There are 76 items, sorted into 13 areas like Bathroom, Kitchen, and Living Areas.",
+   "caption": null,
+   "screen": "tasks_sections",
+   "highlights": []
+  },
+  {
+   "spoken": "Tap an area to open it. The numbers on the right show how many items you've finished.",
+   "tts": "Tap an area to open it. The numbers on the right show how many items you've finished.",
+   "caption": null,
+   "screen": "tasks_open",
+   "highlights": [
+    "sec_bathroom"
+   ]
+  },
+  {
+   "spoken": "Each item is one small thing to check, like making sure each bathroom has only 3 shampoos, 3 conditioners, and 3 body washes.",
+   "tts": "Each item is one small thing to check, like making sure each bathroom has only 3 shampoos, 3 conditioners, and 3 body washes.",
+   "caption": null,
+   "screen": "tasks_open",
+   "highlights": []
+  },
+  {
+   "spoken": "Finished an item? Tap the box next to it.",
+   "tts": "Finished an item? Tap the box next to it.",
+   "caption": null,
+   "screen": "tasks_open",
+   "highlights": [
+    "item1_circle"
+   ]
+  },
+  {
+   "spoken": "Curious why an item is on the list? Tap Instructions and why it matters for the reason behind it.",
+   "tts": "[curious] Curious why an item is on the list? Tap Instructions and why it matters for the reason behind it.",
+   "caption": null,
+   "screen": "tasks_why",
+   "highlights": [
+    "item1_details"
+   ]
+  },
+  {
+   "spoken": "Finished items get a check mark and a line through them, and your count goes up.",
+   "tts": "[happy] Finished items get a check mark and a line through them, and your count goes up.",
+   "caption": null,
+   "screen": "tasks_checked",
+   "highlights": [
+    "item1_done"
+   ]
+  },
+  {
+   "spoken": "Tapped one by mistake? Tap it again to uncheck it.",
+   "tts": "Tapped one by mistake? Tap it again to uncheck it.",
+   "caption": null,
+   "screen": "tasks_checked",
+   "highlights": []
+  },
+  {
+   "spoken": "Then move on to the next area. The Kitchen has 10 items.",
+   "tts": "Then move on to the next area. The Kitchen has 10 items.",
+   "caption": null,
+   "screen": "tasks_kitchen",
+   "highlights": [
+    "sec_kitchen"
+   ]
+  },
+  {
+   "spoken": "At the bottom, you can see how many items you've completed.",
+   "tts": "At the bottom, you can see how many items you've completed.",
+   "caption": null,
+   "screen": "tasks_bottom",
+   "highlights": [
+    "count"
+   ]
+  },
+  {
+   "spoken": "All done? Tap Submit inspection, and your results are on their way to us.",
+   "tts": "[happy] All done? Tap Submit inspection, and your results are on their way to us.",
+   "caption": null,
+   "screen": "tasks_bottom",
+   "highlights": [
+    "submit"
+   ]
+  },
+  {
+   "spoken": "If you see a Your name box above the button, type your name first.",
+   "tts": "If you see a Your name box above the button, type your name first.",
+   "caption": null,
+   "screen": "tasks_bottom_name",
+   "highlights": [
+    "name_box"
+   ]
+  },
+  {
+   "spoken": "Running low on something at the house? That's what the Supplies tab is for.",
+   "tts": "[curious] Running low on something at the house? That's what the Supplies tab is for.",
+   "caption": null,
+   "screen": "supplies_top",
+   "highlights": [
+    "tab_supplies_s"
+   ]
+  },
+  {
+   "spoken": "It's three steps again: pick the item, say how much is left, and tap Add Item to List.",
+   "tts": "[warmly] It's three steps again: pick the item, say how much is left, and tap Add Item to List.",
+   "caption": null,
+   "screen": "supplies_top",
+   "highlights": [
+    "supplies_welcome"
+   ]
+  },
+  {
+   "spoken": "Tap the first box to open the list of items the house uses.",
+   "tts": "Tap the first box to open the list of items the house uses.",
+   "caption": null,
+   "screen": "supplies_list",
+   "highlights": [
+    "item_input"
+   ]
+  },
+  {
+   "spoken": "Or start typing. Type paper, and you'll see paper towels and toilet paper.",
+   "tts": "Or start typing. Type paper, and you'll see paper towels and toilet paper.",
+   "caption": null,
+   "screen": "supplies_typed",
+   "highlights": []
+  },
+  {
+   "spoken": "Can't find it? You can add what you typed as a new item.",
+   "tts": "Can't find it? You can add what you typed as a new item.",
+   "caption": null,
+   "screen": "supplies_typed",
+   "highlights": []
+  },
+  {
+   "spoken": "Then say how much is left, like 2 rolls or half a bottle.",
+   "tts": "Then say how much is left, like 2 rolls or half a bottle.",
+   "caption": null,
+   "screen": "supplies",
+   "highlights": [
+    "howmuch"
+   ]
+  },
+  {
+   "spoken": "Tap Add Item to List, and we'll restock it.",
+   "tts": "[happy] Tap Add Item to List, and we'll restock it.",
+   "caption": null,
+   "screen": "supplies",
+   "highlights": [
+    "additem"
+   ]
+  },
+  {
+   "spoken": "Need the pool service or a plumber? The Contractors tab has La Maison's maintenance vendors.",
+   "tts": "[curious] Need the pool service or a plumber? The Contractors tab has La Maison's maintenance vendors.",
+   "caption": null,
+   "screen": "contractors_top",
+   "highlights": [
+    "tab_contractors_c"
+   ]
+  },
+  {
+   "spoken": "Find the contractor you need, then tap to text or email them.",
+   "tts": "[warmly] Find the contractor you need, then tap to text or email them.",
+   "caption": null,
+   "screen": "contractors_top",
+   "highlights": [
+    "contractors_welcome"
+   ]
+  },
+  {
+   "spoken": "The search box finds a vendor by name, type, phone, or email.",
+   "tts": "The search box finds a vendor by name, type, phone, or email.",
+   "caption": null,
+   "screen": "contractors",
+   "highlights": [
+    "search"
+   ]
+  },
+  {
+   "spoken": "Type pool, for example, and the pool service comes right up.",
+   "tts": "Type pool, for example, and the pool service comes right up.",
+   "caption": null,
+   "screen": "contractors_search",
+   "highlights": []
+  },
+  {
+   "spoken": "Tap Text or Email to reach them directly.",
+   "tts": "Tap Text or Email to reach them directly.",
+   "caption": null,
+   "screen": "contractors_search",
+   "highlights": [
+    "text_btn_pool",
+    "email_btn_pool"
+   ]
+  },
+  {
+   "spoken": "If a vendor has no email on file, the Email button is faded, so send a text.",
+   "tts": "If a vendor has no email on file, the Email button is faded, so send a text.",
+   "caption": null,
+   "screen": "contractors",
+   "highlights": [
+    "email_btn"
+   ]
+  },
+  {
+   "spoken": "Now the Invoices tab. This is where you get paid for your work.",
+   "tts": "[happy] Now the Invoices tab. This is where you get paid for your work.",
+   "caption": null,
+   "screen": "invoices_welcome",
+   "highlights": [
+    "tab_invoices_w"
+   ]
+  },
+  {
+   "spoken": "Good news: you don't type in your shifts. The ones from the calendar are already on the list.",
+   "tts": "Good news: you don't type in your shifts. The ones from the calendar are already on the list.",
+   "caption": null,
+   "screen": "invoices_list",
+   "highlights": [
+    "invoice_shifts"
+   ]
+  },
+  {
+   "spoken": "Work from and Work to set which dates this invoice covers.",
+   "tts": "Work from and Work to set which dates this invoice covers.",
+   "caption": null,
+   "screen": "invoices_top",
+   "highlights": [
+    "invoice_range"
+   ]
+  },
+  {
+   "spoken": "Each cleaning shows the date, the guest who checked out, and the amount.",
+   "tts": "Each cleaning shows the date, the guest who checked out, and the amount.",
+   "caption": null,
+   "screen": "invoices_list",
+   "highlights": [
+    "invoice_row1"
+   ]
+  },
+  {
+   "spoken": "Is a date wrong? Tap the date and pick the right day.",
+   "tts": "[curious] Is a date wrong? Tap the date and pick the right day.",
+   "caption": null,
+   "screen": "invoices_date_pick",
+   "highlights": [
+    "date_picker"
+   ]
+  },
+  {
+   "spoken": "Then write why it changed in the box that appears. The invoice won't send until you do.",
+   "tts": "Then write why it changed in the box that appears. The invoice won't send until you do.",
+   "caption": null,
+   "screen": "invoices_date_reason",
+   "highlights": [
+    "date_reason"
+   ]
+  },
+  {
+   "spoken": "A line marked Paid was already on an invoice, so it's left out of the total.",
+   "tts": "A line marked Paid was already on an invoice, so it's left out of the total.",
+   "caption": null,
+   "screen": "invoices_paid",
+   "highlights": [
+    "paid_row1"
+   ]
+  },
+  {
+   "spoken": "Check them over. The total adds it all up for you.",
+   "tts": "Check them over. The total adds it all up for you.",
+   "caption": null,
+   "screen": "invoices_list",
+   "highlights": [
+    "invoice_total"
+   ]
+  },
+  {
+   "spoken": "Bought something for the house? Tap Supplies. Add the date, what you bought, and the amount you spent.",
+   "tts": "[curious] Bought something for the house? Tap Supplies. Add the date, what you bought, and the amount you spent.",
+   "caption": null,
+   "screen": "invoices_supplies",
+   "highlights": [
+    "supplies_dialog"
+   ]
+  },
+  {
+   "spoken": "You can add a photo of the receipt too. Then tap Add to invoice.",
+   "tts": "You can add a photo of the receipt too. Then tap Add to invoice.",
+   "caption": null,
+   "screen": "invoices_supplies",
+   "highlights": [
+    "supplies_add"
+   ]
+  },
+  {
+   "spoken": "Did an extra cleaning? Tap Extra cleaning, add the date and what it was for, then tap Add to invoice.",
+   "tts": "Did an extra cleaning? Tap Extra cleaning, add the date and what it was for, then tap Add to invoice.",
+   "caption": null,
+   "screen": "invoices_extra",
+   "highlights": [
+    "extra_dialog"
+   ]
+  },
+  {
+   "spoken": "Inspectors, each inspection shows your hours. Tap minus or plus if your time was different.",
+   "tts": "[warmly] Inspectors, each inspection shows your hours. Tap minus or plus if your time was different.",
+   "caption": null,
+   "screen": "invoices_inspector",
+   "highlights": [
+    "insp_hours"
+   ]
+  },
+  {
+   "spoken": "For extra time, tap Extra hours. Add the date, what it was for, and the hours.",
+   "tts": "For extra time, tap Extra hours. Add the date, what it was for, and the hours.",
+   "caption": null,
+   "screen": "invoices_inspector_extra",
+   "highlights": [
+    "invoice_extra_insp"
+   ]
+  },
+  {
+   "spoken": "Next, choose how you'd like to be paid: Zelle, Venmo, check, cash, or direct deposit.",
+   "tts": "Next, choose how you'd like to be paid: Zelle, Venmo, check, cash, or direct deposit.",
+   "caption": null,
+   "screen": "invoices_bottom",
+   "highlights": [
+    "invoice_pay"
+   ]
+  },
+  {
+   "spoken": "Your payment phone fills in from your La Maison staff record. Check that it's right.",
+   "tts": "Your payment phone fills in from your La Maison staff record. Check that it's right.",
+   "caption": null,
+   "screen": "invoices_bottom",
+   "highlights": [
+    "invoice_phone"
+   ]
+  },
+  {
+   "spoken": "There's also a Notes box if you want to tell us something. It's optional.",
+   "tts": "There's also a Notes box if you want to tell us something. It's optional.",
+   "caption": null,
+   "screen": "invoices_bottom",
+   "highlights": [
+    "invoice_notes"
+   ]
+  },
+  {
+   "spoken": "All set? Tap Generate and send invoice. We'll pay you and send you a copy of your invoice.",
+   "tts": "[happy] All set? Tap Generate and send invoice. We'll pay you and send you a copy of your invoice.",
+   "caption": null,
+   "screen": "invoices_bottom",
+   "highlights": [
+    "invoice_generate"
+   ]
+  },
+  {
+   "spoken": "Past invoices lists each invoice you've sent, with a link to its PDF.",
+   "tts": "Past invoices lists each invoice you've sent, with a link to its PDF.",
+   "caption": null,
+   "screen": "invoices_past_open",
+   "highlights": [
+    "past_open"
+   ]
+  },
+  {
+   "spoken": "And if you ever forget a step, the Help tab has it all in writing.",
+   "tts": "[happy] And if you ever forget a step, the Help tab has it all in writing.",
+   "caption": null,
+   "screen": "help",
+   "highlights": [
+    "tab_help"
+   ]
+  },
+  {
+   "spoken": "It covers the whole visit: pick your dates, get on the calendar, then use Tasks, Supplies, and Contractors on the day.",
+   "tts": "It covers the whole visit: pick your dates, get on the calendar, then use Tasks, Supplies, and Contractors on the day.",
+   "caption": null,
+   "screen": "help",
+   "highlights": [
+    "help_welcome"
+   ]
+  },
+  {
+   "spoken": "Want to watch this video again? Tap the link at the top of any page.",
+   "tts": "Want to watch this video again? Tap the link at the top of any page.",
+   "caption": null,
+   "screen": "help",
+   "highlights": [
+    "video_link"
+   ]
+  },
+  {
+   "spoken": "That's everything. Thank you for taking such good care of La Maison.",
+   "tts": "[warmly] That's everything. Thank you for taking such good care of La Maison.",
+   "caption": null,
+   "screen": "END",
+   "highlights": []
+  }
+ ]
+}

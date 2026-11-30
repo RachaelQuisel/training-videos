@@ -2,12 +2,12 @@
 """Build index.html and captions.vtt for the video page from script.json and boundaries.json.
 Run from the repository root:  python3 site/build_page.py"""
 import json, html
-V = 'la-maison-scheduling-page-2026-11-11'
+V = 'la-maison-scheduling-page-2026-11-30'
 FILE = 'LaMaison-App-Walk-through-Video.mp4'
 script = json.load(open(f'{V}/script.json'))
 bounds = json.load(open(f'{V}/boundaries.json'))['bounds']
 segs = script['segments']
-CH = [('My dates', 0), ('Tasks', 22), ('Supplies', 36), ('Contractors', 43), ('Help', 49)]
+CH = [('My dates', 0), ('Tasks', 23), ('Supplies', 37), ('Contractors', 44), ('Invoices', 50), ('Help', 68)]
 lines = [{'t': round(bounds[i], 2), 'e': round(bounds[i + 1], 2), 'text': s['spoken'], 'screen': s['screen']} for i, s in enumerate(segs)]
 chapters = [{'name': n, 'start': round(bounds[i], 2), 'first': i} for n, i in CH]
 total = round(bounds[-1], 2)

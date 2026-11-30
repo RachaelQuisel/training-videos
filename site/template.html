@@ -88,14 +88,15 @@ footer{color:var(--grey);font-size:14px;padding:34px 0 48px}
   <ul class="pills" style="margin-top:18px">
   <li><a class="pill solid" href="https://github.com/RachaelQuisel/training-videos#install">Get the plugin</a></li>
     <li><a class="pill" href="https://5xvhzkfujh.zite.so">The La Maison app</a></li>
+    <li><a class="pill" href="__V__/LaMaison-App-Walk-through-Video-ES.mp4" lang="es">Ver en español</a></li>
   <li><a class="pill" href="https://github.com/RachaelQuisel/training-videos">The repository</a></li>
   <li><a class="pill" href="https://github.com/RachaelQuisel/training-videos/blob/main/plugins/training-video/skills/training-video/SKILL.md">How it works</a></li>
   <li><a class="pill" href="https://github.com/RachaelQuisel/training-videos/blob/main/docs/prd.md">The product requirements</a></li>
 </ul>
   <ul class="stats">
-    <li><b>4:28</b><span>start to finish</span></li>
-    <li><b>52</b><span>slides, one idea each</span></li>
-    <li><b>5</b><span>tabs, none left out</span></li>
+    <li><b>6:18</b><span>start to finish</span></li>
+    <li><b>72</b><span>slides, one idea each</span></li>
+    <li><b>6</b><span>tabs, none left out</span></li>
     <li><b>0</b><span>records saved to the app during capture</span></li>
   </ul>
 </header>
@@ -107,7 +108,7 @@ footer{color:var(--grey);font-size:14px;padding:34px 0 48px}
       <track kind="captions" src="__V__/captions.vtt" srclang="en" label="English">
     </video>
     <div class="chapters" id="chapters" role="group" aria-label="Chapters"></div>
-    <p class="keys"><kbd>Space</kbd> play or pause · <kbd>↑</kbd> <kbd>↓</kbd> previous or next line · <kbd>1</kbd> to <kbd>5</kbd> jump to a tab · <kbd>/</kbd> search</p>
+    <p class="keys"><kbd>Space</kbd> play or pause · <kbd>↑</kbd> <kbd>↓</kbd> previous or next line · <kbd>1</kbd> to <kbd>6</kbd> jump to a tab · <kbd>/</kbd> search</p>
   </div>
   <aside class="panel" aria-label="Transcript">
     <div class="panel-head">
@@ -127,7 +128,7 @@ footer{color:var(--grey);font-size:14px;padding:34px 0 48px}
     <li><b>Write the script</b><span>Plain English, one idea per slide, approved before anything costs money.</span></li>
     <li><b>Capture the screens</b><span>Requests that would save data are blocked. Buttons that write are never pressed.</span></li>
     <li><b>Test the voice</b><span>One short clip with every name in it, before the full narration is bought.</span></li>
-    <li><b>Build the slides</b><span>A yellow box drawn from the measured position of each button, plus a caption.</span></li>
+    <li><b>Build the slides</b><span>A yellow box with a navy outline around each whole button, drawn from its measured position, plus a caption.</span></li>
     <li><b>Time it to the voice</b><span>Every spoken word gets a timestamp, and each slide lands just before its first word.</span></li>
     <li><b>Check the result</b><span>The finished audio is transcribed and compared to the script, and frames are pulled to match.</span></li>
   </ol>
@@ -136,9 +137,9 @@ footer{color:var(--grey);font-size:14px;padding:34px 0 48px}
 <section>
   <h2>Checked, with the numbers</h2>
   <ul class="facts">
-    <li><b>783 of 791</b><span>script words matched to the audio for slide timing</span></li>
-    <li><b>4 of 4</b><span>times the app's name was confirmed as spoken correctly</span></li>
-    <li><b>43</b><span>button positions measured on screen, none drawn by hand</span></li>
+    <li><b>1,070 of 1,085</b><span>script words matched to the audio for slide timing</span></li>
+    <li><b>5 of 5</b><span>times the app's name was confirmed as spoken correctly</span></li>
+    <li><b>71</b><span>button positions measured on screen, none drawn by hand</span></li>
     <li><b>0</b><span>save requests attempted across every capture run</span></li>
   </ul>
 </section>
@@ -214,7 +215,7 @@ document.addEventListener('keydown', e => {
   if (e.key === ' ' && document.activeElement !== v && document.activeElement.tagName !== 'BUTTON') { e.preventDefault(); v.paused ? v.play() : v.pause(); }
   else if (e.key === 'ArrowDown') { e.preventDefault(); seek(D.lines[Math.min(D.lines.length - 1, cur + 1)].t); }
   else if (e.key === 'ArrowUp') { e.preventDefault(); seek(D.lines[Math.max(0, cur - 1)].t); }
-  else if (/^[1-5]$/.test(e.key)) { seek(D.chapters[+e.key - 1].start); }
+  else if (/^[1-6]$/.test(e.key)) { seek(D.chapters[+e.key - 1].start); }
 });
 </script>
 </body>
