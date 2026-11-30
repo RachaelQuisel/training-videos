@@ -2,7 +2,7 @@
 """Check the finished video before sending it.
 
 Usage:
-  python3 verify.py out.mp4 script.json seg/boundaries.json [watch words...]
+  python3 verify.py out.mp4 script.json seg/boundaries.json [watch words...] [--language es]
 
 1. Transcribes the final audio and prints every line, with lines that contain a watch word
    marked, so mispronounced names (Airtable heard as "irritable") stand out.
@@ -19,7 +19,11 @@ BANNED = ['master', 'listen up', 'listen closely', 'pro tip', 'golden rule', 'bo
           'i cannot stress', 'you guessed it', 'pay attention', 'crush', 'supercharge']
 
 
-def main(video, script_path, bounds_path, *watch):
+def whisper_model(lang):
+    return 'base.en' if lang == 'en' else 'small'
+
+
+def main(video, script_path, bounds_path, *watch, lang='en'):
     script = json.load(open(script_path))
     segs = script['segments']
     bounds = json.load(open(bounds_path))['bounds']
@@ -30,8 +34,8 @@ def main(video, script_path, bounds_path, *watch):
     from faster_whisper import WhisperModel
     w = wave.open(wav)
     audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
-    model = WhisperModel('base.en', device='cpu', compute_type='int8')
-    out, _ = model.transcribe(audio, beam_size=1)
+    model = WhisperModel(whisper_model(lang), device='cpu', compute_type='int8')
+    out, _ = model.transcribe(audio, beam_size=1, language=lang)
     watch = [x.lower() for x in watch]
     print('=== transcript (lines with a watch word are marked >>)')
     for s in out:
@@ -70,6 +74,10 @@ def main(video, script_path, bounds_path, *watch):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 4:
+    args = sys.argv[1:]
+    lang = 'en'
+    if '--language' in args:
+        i = args.index('--language'); lang = args[i + 1]; del args[i:i + 2]
+    if len(args) < 3:
         print(__doc__); sys.exit(2)
-    main(*sys.argv[1:])
+    main(*args, lang=lang)

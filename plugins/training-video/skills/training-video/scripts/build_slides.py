@@ -7,7 +7,7 @@ Usage:
 script.json  : title, subtitle, end_title, end_subtitle, caption_fixes, segments
 boxes.json   : {key: {x, y, width, height}} from capture_template.js (viewport pixels)
 brand.json   : red (highlight), black (caption bar and titles), category_label, logo {screen, box},
-               optional edge (thin outline around each highlight) and label_color
+               optional edge (navy outline drawn all the way around each highlight) and label_color
 frames/      : frames/<screen>.png for every screen a segment names
 seg/         : output folder, seg/00.png, seg/01.png, ...
 
@@ -46,6 +46,30 @@ FB = find_font(bold=True)
 def hexrgb(h):
     h = h.lstrip('#')
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+PAD, MARGIN = 10, 5
+
+
+def highlight_rect(b):
+    """Padded rectangle around a measured box, kept inside the screenshot so the whole outline shows."""
+    x0 = OX + (b['x'] - PAD) * SCALE
+    y0 = (b['y'] - PAD) * SCALE
+    x1 = OX + (b['x'] + b['width'] + PAD) * SCALE
+    y1 = (b['y'] + b['height'] + PAD) * SCALE
+    return (max(x0, OX + MARGIN), max(y0, MARGIN),
+            min(x1, OX + W * SCALE - MARGIN), min(y1, H * SCALE - MARGIN))
+
+
+def caption_layout(txt):
+    """Font size, lines and line height for the caption bar: two lines at 24pt, or three at 21pt."""
+    lines = textwrap.wrap(txt, 78)
+    if len(lines) <= 2:
+        return 24, lines, 32
+    lines = textwrap.wrap(txt, 92)
+    if len(lines) > 3:
+        raise SystemExit(f'caption too long for three lines: {txt}')
+    return 21, lines, 27
 
 
 def main(script_path, boxes_path, brand_path, frames_dir, out_dir):
@@ -116,26 +140,21 @@ def main(script_path, boxes_path, brand_path, frames_dir, out_dir):
                 if k not in boxes:
                     print(f'warning: no box for highlight "{k}" in segment "{seg["spoken"][:40]}"', file=sys.stderr)
                     continue
-                b = boxes[k]
-                p = 6
-                x0 = OX + (b['x'] - p) * SCALE
-                y0 = (b['y'] - p) * SCALE
-                x1 = OX + (b['x'] + b['width'] + p) * SCALE
-                y1 = (b['y'] + b['height'] + p) * SCALE
+                x0, y0, x1, y1 = highlight_rect(boxes[k])
                 if EDGE:
-                    d.rounded_rectangle([x0 - 2, y0 - 2, x1 + 2, y1 + 2], radius=10, outline=EDGE, width=2)
-                d.rounded_rectangle([x0, y0, x1, y1], radius=8, outline=RED, width=5 if EDGE else 4)
+                    d.rounded_rectangle([x0 - 3, y0 - 3, x1 + 3, y1 + 3], radius=14, outline=EDGE, width=3)
+                d.rounded_rectangle([x0, y0, x1, y1], radius=11, outline=RED, width=5 if EDGE else 4)
         d.rectangle([0, H - CAP_H, W, H], fill=BLACK)
         txt = seg.get('caption') or seg['spoken']
         for a, b in fixes.items():
             txt = txt.replace(a, b)
-        lines = textwrap.wrap(txt, 78)[:2]
-        fnt = ImageFont.truetype(F, 24)
-        y = H - CAP_H + (CAP_H - len(lines) * 32) // 2
+        size, lines, lh = caption_layout(txt)
+        fnt = ImageFont.truetype(F, size)
+        y = H - CAP_H + (CAP_H - len(lines) * lh) // 2
         for l in lines:
             w = d.textlength(l, font=fnt)
             d.text(((W - w) / 2, y), l, font=fnt, fill='white')
-            y += 32
+            y += lh
         return im
 
     for i, seg in enumerate(script['segments']):

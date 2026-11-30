@@ -111,7 +111,10 @@ python3 scripts/build_slides.py script.json boxes.json brand.json frames/ seg/
 
 - The screenshot fills the top 87.5% of the slide.
 - A 90-pixel caption bar fills the rest.
-- Each highlight is a rounded box with 6 pixels of padding.
+- Each highlight is a rounded box with 10 pixels of padding around the whole button or card.
+- With `edge` set in `brand.json`, a navy outline runs all the way around the yellow box.
+- A box that would run past the edge of the screenshot is pulled back inside it, so the whole outline shows.
+- A long caption wraps to three smaller lines instead of being cut off.
 - TITLE, RULE, and END screens become cards with the logo cropped from a captured frame.
 - The script warns about any highlight key it cannot find. Add those to `extra_boxes` before you continue.
 
@@ -126,6 +129,8 @@ bash scripts/assemble.sh seg/list.txt narration.mp3 <total from align> out.mp4
 `align_narration.py` transcribes the narration and records a time for every word. It matches those words to the script. Each slide then starts just before its first spoken word.
 
 It prints how many script words matched. If fewer than 90% matched, the narration was probably made from a different version of the script.
+
+For narration in another language, add `--language` with the language code, for example `--language es`, to both `align_narration.py` and `verify.py`. Without it, the English-only transcription model reads the audio as English, and fewer than half the words match.
 
 For captions only, with no voice:
 
@@ -174,6 +179,14 @@ Make the full narration again only when more than about a third of the segments 
 - The usual next step is to play the first 30 seconds.
 
 When the app changes later, list its tabs and buttons again. Compare that list with the saved `script.json`. Capture only the screens that changed.
+
+## Making a version in another language
+
+- Copy `script.json` and translate each `spoken` line. Keep the same screens and highlights, so the same frames and `boxes.json` work.
+- Keep button and tab names as the app shows them. Give the meaning in the viewer's language the first time a section names a tab.
+- Pick a voice that speaks the language. A voice ID from the ElevenLabs voice library works in `narrate.py` without adding it to the account.
+- Make one test clip with every name in it, and check it with a larger faster-whisper model in that language.
+- Run `align_narration.py` and `verify.py` with `--language` and the language code.
 
 ## Known problems and their fixes
 

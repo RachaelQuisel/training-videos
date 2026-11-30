@@ -2,11 +2,13 @@
 """Find where each script segment starts in one long narration file.
 
 Usage:
-  python3 align_narration.py script.json narration16k.wav seg/list.txt [--lead 0.15] [--pad 0.8]
+  python3 align_narration.py script.json narration16k.wav seg/list.txt [--lead 0.15] [--pad 0.8] [--language es]
 
 narration16k.wav must be 16 kHz mono (ffmpeg -i narration.mp3 -ac 1 -ar 16000 narration16k.wav).
 Writes an ffmpeg concat list with a duration for every slide, and boundaries.json next to it.
 Prints the total length to pass to assemble.sh.
+--language is the narration's language code (default en). Any language other than en uses the
+multilingual transcription model.
 
 How it works: faster-whisper gives a timestamp for every spoken word. The script words and
 the transcript words are matched with difflib, so small transcription errors (letters read
@@ -14,18 +16,25 @@ as one word, numbers merged) only shift a boundary by a word or two. Unmatched s
 interpolated. Each boundary is pulled 'lead' seconds earlier so the slide appears just before
 its first word.
 """
-import re, json, wave, sys, bisect, os
+import re, json, wave, sys, bisect, os, unicodedata
 import numpy as np
 from difflib import SequenceMatcher
 
 
 def norm(t):
-    return re.findall(r'[a-z0-9]+', t.lower().replace("'", ''))
+    t = unicodedata.normalize('NFKD', t.lower().replace("'", '')).encode('ascii', 'ignore').decode()
+    return re.findall(r'[a-z0-9]+', t)
+
+
+def whisper_model(lang):
+    return 'base.en' if lang == 'en' else 'small'
 
 
 def main():
     args = sys.argv[1:]
-    lead, pad = 0.15, 0.8
+    lead, pad, lang = 0.15, 0.8, 'en'
+    if '--language' in args:
+        i = args.index('--language'); lang = args[i + 1]; del args[i:i + 2]
     if '--lead' in args:
         i = args.index('--lead'); lead = float(args[i + 1]); del args[i:i + 2]
     if '--pad' in args:
@@ -44,8 +53,8 @@ def main():
     audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
     total = len(audio) / 16000
 
-    model = WhisperModel('base.en', device='cpu', compute_type='int8')
-    out, _ = model.transcribe(audio, beam_size=1, word_timestamps=True)
+    model = WhisperModel(whisper_model(lang), device='cpu', compute_type='int8')
+    out, _ = model.transcribe(audio, beam_size=1, word_timestamps=True, language=lang)
     hyp = []
     for s in out:
         for word in s.words:
